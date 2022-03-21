@@ -1,0 +1,1 @@
+Script provided by [1two link directory](https://www.1two.org)
