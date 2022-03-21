@@ -22,9 +22,9 @@ After having installed the script, simply add this snippet to call a star rating
 `echo starBar(5, 203, 44);`
 It is a function with three arguments:
 
-* 1st argument: number of stars (5 in our case),
-* 2nd argument: Media ID (the ID - from the database - of your Media),
-* 3rd argument: width of your star graphic (in pixels - 44 in our case).
+* 1st argument: **number of stars** (5 in our case),
+* 2nd argument: **Media ID** (the ID - from the database - of your Media),
+* 3rd argument: **width of your star graphic** (in pixels - 44 in our case).
 
 ## How the system works?
 
